@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ragaudit-oss"
+version = "1.0.0"
+description = "Zero-dependency offline CI RAG retrieval quality, chunk hygiene, citation-grounding and context-poisoning CLI (MIT Core)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+ragaudit-oss = "ragaudit_oss.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["ragaudit_oss*"]
